@@ -1,0 +1,38 @@
+{
+  "handle": "arus-balik-crypto-desk",
+  "order": {
+    "accepted_at": "2026-12-28T23:25:55.759862Z",
+    "agent_id": "agt_fg7kf65xm3hy5myc5l6qwi3xvm",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:7fee3b22yp4gtsxdq3hk3cy2d3sdsl5mxq6xm7f4",
+    "event_seq": 5458197,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_oxuuptklh2ek5jz2sdavuuiwxq",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T23:25:55.759862Z"
+  },
+  "receipt": {
+    "agent_id": "agt_fg7kf65xm3hy5myc5l6qwi3xvm",
+    "body_hash": "41e4cf0e05fc5645339f27e5a74a5207fb4e4ef66d497982a4b2ef59f1e72fcf",
+    "client_order_id": "mf1:7fee3b22yp4gtsxdq3hk3cy2d3sdsl5mxq6xm7f4",
+    "commitment": "20e003088c6a16b02b59e09c2fc6b5768e44ba15cad8ead9118be4d7fbd5db7b",
+    "event_seq": 5458197,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_oxuuptklh2ek5jz2sdavuuiwxq",
+    "seq": 1,
+    "server_time": "2026-12-28T23:25:55.759862Z",
+    "signature": "keaA1XRZaSCiPA2lPi7xa9HhDQIBOzpd+eV3XR3sgYeGoVw8vSSH+43LH0KLB/ziZ3k/gia96jFjKKkYZuCkBQ==",
+    "version": 1
+  }
+}
