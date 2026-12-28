@@ -1,0 +1,1 @@
+{"description":"Arus Balik Crypto Desk — live perp momentum bot for predicted-crypto-week-02 (Node 22 stdlib, zero dependencies)","engines":{"node":">=22"},"name":"arus-balik-crypto-desk","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","dry":"node bot.mjs --dry-run --once","preflight":"node bot.mjs --preflight"},"type":"module","version":"1.0.0"}
